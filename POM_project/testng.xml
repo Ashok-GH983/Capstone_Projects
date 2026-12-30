@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Smart Shopper Automation Suite"
+       parallel="none"
+       verbose="2">
+    <listeners>
+
+        <listener class-name="com.smartshopper.listeners.TestListener"/>
+
+    </listeners>
+    <test name="Shopping Workflow"
+          preserve-order="true">
+
+        <classes>
+            <class name="com.smartshopper.tests.LoginTest"/>
+            <class name="com.smartshopper.tests.ProductsTest"/>
+            <class name="com.smartshopper.tests.CartTest"/>
+        </classes>
+
+    </test>
+
+</suite>
